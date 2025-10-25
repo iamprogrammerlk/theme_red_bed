@@ -3,16 +3,25 @@
 <br><br>
 
 <div align="center" style="text-align: center;">
-  <a href="https://iamprogrammer.lk">
-    <img src="https://avatars.githubusercontent.com/u/17584831?v=4" alt="iamprogrammer.lk" width="200">
+  <a href="https://iamprogrammer.lk/theme_red_bed">
+    <img src="resource/promo_tile/marquee_promo_tile_1400x560.png" alt="iamprogrammer.lk" width="100%">
   </a>
 </div>
 
 <br><br>
 
-# {{PROJECT_TITLE}}
+# Red Bed (Theme by I am Programmer)
 
-{{PROJECT_DESCRIPTION}}
+_Theme for Chromium-based Web Browsers_
+
+Fuel your browser with pure energy using Red Bed. Its vivid red hues bring passion, power, and motivation to your
+everyday browsing, helping you stay sharp and inspired. Crafted for Google Chrome and other Chromium-based web
+browsers, this theme is made for those who love bold color and unstoppable momentum.
+
+Transform your browsing experience today with this beautiful theme, where minimalism meets elegance. With this
+beautifully designed theme, you can enjoy a more pleasant and productive digital journey.
+
+📢 Feel free to leave feedback 📢
 
 > [!TIP]
 >
@@ -199,7 +208,7 @@ See [license][license_md] for more information.
 
 ---
 
-[chromewebstore]: https://chromewebstore.google.com/detail/{{CHROME_EXTENSION_ID}}
+[chromewebstore]: https://chromewebstore.google.com/detail/ajphdehhhoenanehnnecepnlecemdcik
 [releases]: /../../releases
 [extensions]: chrome://extensions
 [chrome]: https://www.google.com/chrome/
